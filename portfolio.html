@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshitha's Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f6f9;
+      color: #333;
+    }
+    header {
+      background: #0077b6;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #023e8a;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      background: white;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    h2 {
+      color: #0077b6;
+      border-bottom: 2px solid #90e0ef;
+      padding-bottom: 5px;
+    }
+    img.profile {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+      margin-bottom: 15px;
+    }
+    .skills span {
+      display: inline-block;
+      background: #90e0ef;
+      margin: 5px;
+      padding: 8px 12px;
+      border-radius: 20px;
+      font-size: 14px;
+    }
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Harshitha's Portfolio</h1>
+    <p>BCA Student | Athlete | Aspiring UPSC Candidate</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#academics">Academics</a>
+    <a href="#skills">Skills</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <!-- Your photo will show here -->
+    <img src="myphoto.jpg" alt="Harshitha Photo" class="profile">
+    <p>Hello! I'm Harshitha, a second-year BCA student. I love sports, drawing, and I'm passionate about achieving my dream of clearing the UPSC exam.</p>
+  </section>
+
+  <section id="academics">
+    <h2>Academics</h2>
+    <ul style="text-align:left;">
+      <li>Currently studying: BCA 2nd Year</li>
+      <li>Subjects: Programming, Data Structures, Mathematics, etc.</li>
+      <li>Projects: Mini HTML/CSS projects, Paper Presentations</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+      <span>C Programming</span>
+      <span>Drawing</span>
+      <span>Athletics</span>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <ul style="text-align:left;">
+      <li>🏅 1st Prize - 400m Running</li>
+      <li>🥈 2nd Prize - 100m Running</li>
+      <li>Presented Paper in College Competition</li>
+      <li>Won 9 Medals in Sports Events</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:harshitha@example.com">harshitha@example.com</a></p>
+    <p>LinkedIn: <a href="#">linkedin.com/in/harshitha</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Harshitha | Student Portfolio</p>
+  </footer>
+
+  <script>
+    // Smooth scroll effect
+    document.querySelectorAll('nav a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({
+          behavior: 'smooth'
+        });
+      });
+    });
+  </script>
+</body>
+</html>
